@@ -1,1 +1,1 @@
-web:gunicorn freshcart .wsgi
+web:gunicorn freshcart.wsgi
